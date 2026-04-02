@@ -54,4 +54,4 @@ Find code examples for other programming languages [**here**](https://github.com
   ]
 }
 ```
-With our Macys Scraper, you can easily pull public data from any Macys web page. Gather specific product details like the sizes available, color options, shipping details or material specifications to better understand the market and outshine your competitors. If you need assistance, feel free to reach out to our responsive support team through live chat or shoot us an email at hello@oxylabs.io.
+With our Macys Scraper, you can easily pull public data from any Macys web page. Gather specific product details like the sizes available, color options, shipping details or material specifications to better understand the market and outshine your competitors. If you need assistance, feel free to reach out to our responsive support team through live chat or shoot us an email at support@oxylabs.io.
